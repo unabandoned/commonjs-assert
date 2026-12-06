@@ -31,9 +31,9 @@
     "browser"
   ],
   "devDependencies": {
-    "@babel/cli": "8.1.4",
-    "@babel/core": "8.1.4",
-    "@babel/preset-env": "8.1.4",
+    "@babel/cli": "8.1.5",
+    "@babel/core": "8.1.5",
+    "@babel/preset-env": "8.1.5",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@ljharb/eslint-config": "22.2.5",
