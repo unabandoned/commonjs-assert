@@ -52,5 +52,8 @@
   },
   "engines": {
     "node": ">=22.12"
+  },
+  "overrides": {
+    "debug": "npm:@unabandoned/debug@^5.0.0"
   }
 }
